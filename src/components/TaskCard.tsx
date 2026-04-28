@@ -1,10 +1,5 @@
 import { type Task } from "../types";
-import {
-  IconCheck,
-  IconTrash,
-  IconFlag,
-  IconFlagFilled,
-} from "@tabler/icons-react";
+import { IconCheck, IconTrash, IconFlagFilled } from "@tabler/icons-react";
 
 interface TaskCardProps {
   task: Task;

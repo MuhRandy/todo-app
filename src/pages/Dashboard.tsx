@@ -5,7 +5,7 @@ import { useCategories } from "../hooks/useCategories";
 import TaskCard from "../components/TaskCard";
 import TaskForm from "../components/TaskForm";
 import CategoryModal from "../components/CategoryModal";
-import { IconPlus, IconLogout, IconCategory } from "@tabler/icons-react";
+import { IconLogout, IconCategory } from "@tabler/icons-react";
 
 type FilterType = "all" | "pending" | "completed" | "overdue";
 

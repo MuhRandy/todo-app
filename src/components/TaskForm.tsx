@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { type Priority, type Recurrence, type Category } from "../types";
-import { IconPlus, IconX } from "@tabler/icons-react";
+import { IconPlus } from "@tabler/icons-react";
 
 interface TaskFormProps {
   categories: Category[];
